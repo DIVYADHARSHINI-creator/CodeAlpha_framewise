@@ -32,6 +32,14 @@ npm run build
 npm run preview
 ```
 
+## Host on GitHub Pages
+
+The GitHub Actions workflow builds and deploys the site whenever changes are pushed to `main`. In the repository, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The public site is served at:
+
+`https://divyadharshini-creator.github.io/CodeAlpha_framewise/`
+
+The YOLOX-S model downloads the first time detection starts. Webcam and video frames remain on the visitor's device.
+
 ## Model and licenses
 
 The pretrained YOLOX-S COCO model is provided by [OpenCV Zoo](https://github.com/opencv/opencv_zoo/tree/main/models/object_detection_yolox) under Apache-2.0. OpenCV.js is Apache-2.0 and ONNX Runtime Web is MIT. The model is loaded from OpenCV Zoo at runtime and is not included in this repository.
