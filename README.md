@@ -32,13 +32,11 @@ npm run build
 npm run preview
 ```
 
-## Host on GitHub Pages
+## Deploy on Render
 
-The GitHub Actions workflow builds and deploys the site whenever changes are pushed to `main`. In the repository, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The public site is served at:
+The included `render.yaml` configures this project as a Render Static Site. In the Render dashboard, create a **Blueprint** from this repository and apply the `framewise` service. It builds with `npm ci && npm run build`, publishes `frontend/dist`, and redeploys when `main` changes.
 
-`https://divyadharshini-creator.github.io/CodeAlpha_framewise/`
-
-The YOLOX-S model downloads the first time detection starts. Webcam and video frames remain on the visitor's device.
+The YOLOX-S model downloads the first time detection starts. Webcam and video frames remain on the visitor's device; camera access works on Render's HTTPS site.
 
 ## Model and licenses
 
